@@ -1,0 +1,44 @@
+.section {
+  position: relative;
+  padding: clamp(120px, 20vh, 240px) 0;
+  background: var(--bg-dark);
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 var(--px);
+  text-align: center;
+}
+
+.accentLine {
+  width: 60px;
+  height: 1px;
+  background: var(--accent);
+  margin: 0 auto 60px;
+  transform-origin: center;
+}
+
+.statement {
+  font-family: var(--font-heading);
+  font-size: clamp(1.4rem, 2.8vw, 2.4rem);
+  font-weight: var(--fw-light);
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+  color: var(--text-light);
+}
+
+.mask {
+  overflow: hidden;
+  display: inline-flex;
+  vertical-align: top;
+}
+
+.word {
+  display: inline-block;
+  will-change: transform;
+}
+
+.space {
+  display: inline-block;
+}

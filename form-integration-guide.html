@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>شرح الفورمات وطريقة الربط</title>
+    <style>
+      :root {
+        --bg: #f7f3ea;
+        --text: #181818;
+        --muted: #5d5a53;
+        --line: #d4c7ad;
+        --accent: #8f7442;
+        --panel: #fffdf8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.8;
+      }
+
+      .page {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px 36px 56px;
+      }
+
+      .hero {
+        padding: 26px 28px;
+        border: 1px solid var(--line);
+        background: linear-gradient(180deg, #fffdf8 0%, #f3ede1 100%);
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+      }
+
+      h1 {
+        font-size: 30px;
+        margin-bottom: 10px;
+        color: var(--accent);
+      }
+
+      .lead {
+        margin: 0;
+        font-size: 18px;
+        color: var(--muted);
+      }
+
+      .section {
+        margin-top: 28px;
+        padding: 22px 24px;
+        border: 1px solid var(--line);
+        background: var(--panel);
+      }
+
+      .section h2 {
+        font-size: 22px;
+        margin-bottom: 12px;
+        color: var(--accent);
+      }
+
+      .card {
+        margin-top: 14px;
+        padding: 14px 16px;
+        border: 1px solid #e5dcc9;
+        background: #fffcf5;
+      }
+
+      .card h3 {
+        font-size: 18px;
+        margin-bottom: 8px;
+      }
+
+      ul {
+        margin: 8px 0 0;
+        padding: 0 18px 0 0;
+      }
+
+      li {
+        margin: 6px 0;
+      }
+
+      .warn {
+        margin-top: 14px;
+        padding: 14px 16px;
+        border-right: 4px solid #b54a3e;
+        background: #fff0ee;
+      }
+
+      .good {
+        margin-top: 14px;
+        padding: 14px 16px;
+        border-right: 4px solid #4d7c56;
+        background: #eef9f0;
+      }
+
+      .steps {
+        counter-reset: item;
+        list-style: none;
+        padding: 0;
+        margin: 12px 0 0;
+      }
+
+      .steps li {
+        counter-increment: item;
+        margin: 10px 0;
+        padding: 10px 14px;
+        border: 1px solid #e5dcc9;
+        background: #fffdf8;
+      }
+
+      .steps li::before {
+        content: counter(item) ". ";
+        color: var(--accent);
+        font-weight: 700;
+      }
+
+      .footer {
+        margin-top: 22px;
+        font-size: 14px;
+        color: var(--muted);
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <h1>شرح بسيط للفورمات الأربعة وطريقة ربطها</h1>
+        <p class="lead">
+          هذا الملخص يشرح كل فورم في موقع Apex بشكل بسيط جدًا، وما هي أفضل طريقة
+          لربطه حتى تصلك الطلبات بشكل منظم ويمكنك مراجعتها بسهولة.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>1) كل فورم وظيفته إيه؟</h2>
+
+        <div class="card">
+          <h3>Freight Shipping</h3>
+          <p>
+            هذا فورم طلب تسعير شحنة نقل. العميل يكتب نقطة البداية، نقطة الوصول،
+            وتفاصيل البضاعة. معناه أن العميل يريد نقل شحنة من مكان إلى مكان.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Warehousing</h3>
+          <p>
+            هذا فورم طلب تخزين أو تخصيص مساحة داخل المخزن. العميل يحدد نوع
+            البضاعة، تصنيفها، المساحة المطلوبة، مدة التخزين، وهل يحتاج تبريد أو
+            حماية أو التعامل مع مواد خطرة.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Supply Chain</h3>
+          <p>
+            هذا فورم استشارة أو عرض سعر لسلسلة الإمداد. العميل يحدد نوع العملية،
+            المنطقة أو خط السير، ثم يشرح احتياجه بالتفصيل في الملاحظات.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Last-Mile Delivery</h3>
+          <p>
+            هذا فورم خاص بالتوصيل النهائي. العميل يحدد نقطة الخروج، نوع الوجهة أو
+            نوع الشحنة، ووقت التسليم المطلوب.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>2) المشكلة الحالية في الفورمات</h2>
+
+        <div class="warn">
+          الفورمات الآن شكل فقط، وليست موصولة فعليًا. كذلك لا يوجد فيها اسم
+          العميل أو إيميله أو رقمه، وبالتالي حتى لو استقبلت الطلب فلن تعرف من
+          أرسله.
+        </div>
+
+        <ul>
+          <li>الأزرار الحالية ليست إرسال حقيقي للفورم.</li>
+          <li>لا يوجد مسار backend يستقبل البيانات.</li>
+          <li>لا يوجد مكان حفظ دائم للطلبات.</li>
+          <li>لا توجد بيانات تواصل أساسية للعميل.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>3) الطريقة الصح لربط الفورمات</h2>
+
+        <div class="good">
+          أفضل طريقة بسيطة وعملية بالنسبة لك:
+          <strong>كل فورم يرسل إلى backend ثم يتم حفظه في Google Sheet مع إرسال إشعار لك بالإيميل.</strong>
+        </div>
+
+        <ul>
+          <li>العميل يملأ الفورم ويضغط إرسال.</li>
+          <li>الموقع يرسل البيانات إلى API داخل المشروع.</li>
+          <li>الـ API يتحقق من البيانات.</li>
+          <li>بعدها يتم حفظ الطلب داخل Google Sheet.</li>
+          <li>وفي نفس اللحظة يصلك إشعار بالإيميل بملخص الطلب.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>4) إيه البيانات التي يجب إضافتها لكل فورم؟</h2>
+        <ul>
+          <li>الاسم الكامل</li>
+          <li>اسم الشركة</li>
+          <li>البريد الإلكتروني</li>
+          <li>رقم الهاتف أو واتساب</li>
+        </ul>
+        <p>
+          هذه الحقول يجب أن تكون موجودة في الأربع فورمات، لأن بدونها الطلب
+          سيكون ناقص ولن تستطيع التواصل مع العميل.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>5) كيف يكون ملف الداتا الذي تراجعه؟</h2>
+        <p>
+          لو أنت تريد "ملف" تفتحه وتتابع الطلبات بسهولة، فالأفضل أن يكون
+          <strong>Google Sheet</strong> وليس ملف JSON داخل المشروع.
+        </p>
+        <ul>
+          <li>يمكنك فتحه من أي مكان.</li>
+          <li>كل الطلبات تظهر فيه فورًا.</li>
+          <li>يمكن عمل شيت واحد أو 4 صفحات داخل نفس الملف.</li>
+          <li>أسهل في الفرز والمراجعة والمتابعة.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>6) الخلاصة السريعة</h2>
+        <ol class="steps">
+          <li>نضيف بيانات التواصل في الأربع فورمات.</li>
+          <li>نحوّل الأزرار إلى إرسال حقيقي.</li>
+          <li>ننشئ API تستقبل البيانات.</li>
+          <li>نربط API بـ Google Sheet.</li>
+          <li>نضيف إشعار إيميل عند كل طلب جديد.</li>
+        </ol>
+      </section>
+
+      <p class="footer">
+        Apex Logistics • ملخص مبسط لشرح الفورمات وطريقة الربط
+      </p>
+    </main>
+  </body>
+</html>

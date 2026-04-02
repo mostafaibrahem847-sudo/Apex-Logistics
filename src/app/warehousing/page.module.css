@@ -1,0 +1,418 @@
+.page {
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 80% 10%, rgba(200, 184, 154, 0.1), transparent 28rem),
+    linear-gradient(180deg, #060708 0%, var(--bg-dark) 44%, #0d0e10 100%);
+  color: var(--text-light);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--px);
+}
+
+.hero {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  align-items: end;
+  padding: 180px 0 72px;
+  isolation: isolate;
+}
+
+.heroImage,
+.philosophyImage {
+  background-image: url('/images/warehouse.webp');
+  background-position: center;
+  background-size: cover;
+}
+
+.heroImage {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  filter: saturate(0.6) contrast(1.12) brightness(0.42);
+  transform: scale(1.03);
+  overflow: hidden;
+}
+
+.heroImage::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: clamp(88px, 11vw, 164px);
+  background: linear-gradient(180deg, rgba(13, 14, 16, 0) 0%, rgba(13, 14, 16, 0.42) 38%, rgba(13, 14, 16, 0.82) 74%, var(--bg-dark) 100%);
+}
+
+.heroShade {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(circle at 18% 34%, rgba(10, 10, 10, 0.94) 0%, rgba(10, 10, 10, 0.82) 24%, rgba(10, 10, 10, 0.48) 54%, rgba(10, 10, 10, 0.08) 100%),
+    linear-gradient(180deg, rgba(10, 10, 10, 0.12) 0%, rgba(10, 10, 10, 0.3) 48%, rgba(10, 10, 10, 0.8) 100%);
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 320px);
+  align-items: end;
+  gap: clamp(40px, 8vw, 120px);
+}
+
+.heroContent {
+  max-width: 760px;
+}
+
+.title {
+  margin-top: 24px;
+  font-family: var(--font-heading);
+  font-size: clamp(4.6rem, 11vw, 12rem);
+  font-weight: var(--fw-black);
+  line-height: 0.78;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+
+.title span {
+  display: block;
+  color: var(--text-light);
+}
+
+.heroCopy {
+  max-width: 620px;
+  margin-top: 28px;
+  font-family: var(--font-copy);
+  font-size: clamp(1rem, 1.2vw, 1.22rem);
+  line-height: 1.72;
+  color: var(--text-light-muted);
+}
+
+.heroStat,
+.capabilityCard,
+.philosophyPanel,
+.form,
+.signalItem {
+  border: 1px solid var(--border-dark);
+  background: rgba(17, 17, 17, 0.76);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.24);
+  backdrop-filter: blur(16px);
+}
+
+.heroStat {
+  padding: 28px;
+}
+
+.heroStat small,
+.kicker {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.heroStat strong {
+  display: block;
+  margin-top: 10px;
+  font-family: var(--font-heading);
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  line-height: 0.9;
+}
+
+.heroStat span {
+  display: block;
+  margin-top: 12px;
+  color: var(--text-light-muted);
+}
+
+.heroMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 48px;
+  font-family: var(--font-body);
+  font-size: var(--fs-caption);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-light-subtle);
+}
+
+.capabilitiesSection,
+.philosophySection,
+.allocationSection {
+  position: relative;
+  padding: clamp(84px, 10vw, 140px) 0;
+}
+
+.capabilitiesSection {
+  padding-top: clamp(84px, 10vw, 140px);
+  background: rgba(10, 10, 10, 0.82);
+}
+
+.philosophySection,
+.allocationSection {
+  border-top: 1px solid var(--border-dark);
+}
+
+.capabilitiesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--border-dark);
+  background: var(--border-dark);
+}
+
+.capabilityCard {
+  min-height: 230px;
+  padding: 28px;
+}
+
+.cardIcon {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 44px;
+  border: 1px solid rgba(200, 184, 154, 0.44);
+  color: var(--accent);
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+}
+
+.capabilityCard h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.2rem, 1.65vw, 1.65rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.capabilityCard p {
+  margin-top: 14px;
+  font-size: var(--fs-small);
+  line-height: 1.68;
+  color: var(--text-light-muted);
+}
+
+.philosophyGrid {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.95fr) minmax(320px, 1.05fr);
+  gap: 1px;
+  border: 1px solid var(--border-dark);
+  background: var(--border-dark);
+}
+
+.philosophyImage {
+  min-height: 440px;
+  filter: saturate(0.58) contrast(1.08) brightness(0.46);
+}
+
+.philosophyPanel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(32px, 5vw, 64px);
+}
+
+.philosophyTitle,
+.allocationIntro h2 {
+  margin-top: 20px;
+  font-family: var(--font-heading);
+  font-size: clamp(2.4rem, 4.4vw, 4.6rem);
+  font-weight: var(--fw-bold);
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.philosophyTitle {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.philosophyLine {
+  display: block;
+}
+
+.philosophyPanel {
+  overflow: hidden;
+}
+
+.philosophyAccent {
+  display: block;
+  color: var(--accent);
+}
+
+.philosophyPanel p,
+.allocationIntro p {
+  max-width: 540px;
+  margin-top: 22px;
+  font-size: var(--fs-body);
+  line-height: 1.75;
+  color: var(--text-light-muted);
+}
+
+.allocationGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(420px, 1.1fr);
+  align-items: start;
+  gap: clamp(42px, 7vw, 104px);
+}
+
+.allocationIntro h2 {
+  color: var(--text-light);
+}
+
+.signalList {
+  display: grid;
+  gap: 14px;
+  margin-top: 36px;
+}
+
+.signalItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px 18px;
+}
+
+.signalItem span {
+  font-family: var(--font-body);
+  font-size: var(--fs-caption);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-light-muted);
+}
+
+.signalItem strong {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  color: var(--accent);
+}
+
+.form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--border-dark);
+}
+
+.form label,
+.checkboxRow {
+  padding: 24px;
+  background: #101114;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-family: var(--font-body);
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-medium);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-light-subtle);
+}
+
+.form input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text-light);
+  font: inherit;
+  font-size: var(--fs-small);
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.form input::placeholder {
+  color: var(--text-light-subtle);
+}
+
+.checkboxRow {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.checkItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-body);
+  font-size: var(--fs-caption);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-light-muted);
+}
+
+.checkItem input {
+  width: 14px;
+  height: 14px;
+  accent-color: var(--accent);
+}
+
+.form button {
+  grid-column: 1 / -1;
+  width: calc(100% - 48px);
+  margin: 24px;
+}
+
+@media (max-width: 1100px) {
+  .heroGrid,
+  .philosophyGrid,
+  .allocationGrid,
+  .capabilitiesGrid,
+  .form {
+    grid-template-columns: 1fr;
+  }
+
+  .heroStat {
+    max-width: 360px;
+  }
+
+	.philosophyImage {
+	  min-height: 320px;
+	}
+
+	.philosophyTitle {
+	  max-width: none;
+	}
+}
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: auto;
+    padding: 152px 0 72px;
+  }
+
+  .capabilityCard,
+  .philosophyPanel {
+    padding: 24px 20px;
+  }
+
+	.cardIcon {
+	  margin-bottom: 28px;
+	}
+
+	.philosophyTitle {
+	  font-size: clamp(2.4rem, 12vw, 4rem);
+	}
+
+	.checkboxRow {
+	  display: grid;
+    gap: 14px;
+  }
+}

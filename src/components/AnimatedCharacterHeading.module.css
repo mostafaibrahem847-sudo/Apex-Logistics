@@ -1,0 +1,19 @@
+.line {
+  display: block;
+  white-space: nowrap;
+}
+
+.line + .line {
+  margin-top: 0.02em;
+}
+
+.charMask {
+  display: inline-flex;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.char {
+  display: inline-block;
+  will-change: transform;
+}
