@@ -502,3 +502,8 @@
    Updated `src/components/Footer.tsx` so the lower `APEX LOGISTICS` marquee now sits inside the footer content area, directly above the `© ... All rights reserved.` row instead of dropping below the footer.
    Updated `src/components/Footer.module.css` to remove the ticker band borders and separate framed-strip treatment, reducing the contrast so both marquees read as part of the footer itself rather than detached bars.
    Verified with `npm run lint` and `npm run build`; lint passed with the existing warnings only, and the production build completed successfully.
+
+118. Restored the lower footer ticker to full-width while keeping it visually integrated with the footer.
+   Updated `src/components/Footer.tsx` to move the lower `APEX LOGISTICS` marquee back outside the constrained footer container so it spans the full viewport width like the upper ticker, while still sitting directly under the footer content.
+   Updated `src/components/Footer.module.css` to keep the lower ticker flush with the footer content using a simple top margin instead of the previous contained placement.
+   Verified with `npm run lint` and `npm run build`; lint passed with the existing warnings only, and the production build completed successfully.
