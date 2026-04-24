@@ -153,6 +153,21 @@ export default function Footer() {
 
         <div className={styles.divider} />
 
+        <div className={`${styles.tickerBand} ${styles.tickerBandBottom}`} aria-hidden="true">
+          <div className={styles.tickerTrack}>
+            {TICKER_ITEMS.map((item, index) => (
+              <span key={`bottom-${index}`} className={styles.tickerItem}>
+                {item}
+              </span>
+            ))}
+            {TICKER_ITEMS.map((item, index) => (
+              <span key={`bottom-duplicate-${index}`} className={styles.tickerItem}>
+                {item}
+              </span>
+            ))}
+          </div>
+        </div>
+
         <div className={styles.bottom}>
           <span className={styles.copyright}>
             © {new Date().getFullYear()} Apex Logistics. All rights reserved.
@@ -178,21 +193,6 @@ export default function Footer() {
               </svg>
             </a>
           </div>
-        </div>
-      </div>
-
-      <div className={`${styles.tickerBand} ${styles.tickerBandBottom}`} aria-hidden="true">
-        <div className={styles.tickerTrack}>
-          {TICKER_ITEMS.map((item, index) => (
-            <span key={`bottom-${index}`} className={styles.tickerItem}>
-              {item}
-            </span>
-          ))}
-          {TICKER_ITEMS.map((item, index) => (
-            <span key={`bottom-duplicate-${index}`} className={styles.tickerItem}>
-              {item}
-            </span>
-          ))}
         </div>
       </div>
     </footer>

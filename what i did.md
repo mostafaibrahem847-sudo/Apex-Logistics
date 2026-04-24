@@ -497,3 +497,8 @@
    Updated `src/components/Footer.tsx` to render one ticker strip above the footer content and another below it, each repeating `APEX LOGISTICS` across duplicated marquee tracks for a seamless loop.
    Updated `src/components/Footer.module.css` to style the new bands with oversized headline typography, soft gold low-contrast text, framed borders, and a continuous right-to-left marquee animation that fits the site's existing dark footer language.
    Verified with `npm run lint` and `npm run build`; lint passed with the existing warnings only, and the production build completed successfully.
+
+117. Blended the footer ticker into the footer layout and moved the lower strip above the copyright row.
+   Updated `src/components/Footer.tsx` so the lower `APEX LOGISTICS` marquee now sits inside the footer content area, directly above the `© ... All rights reserved.` row instead of dropping below the footer.
+   Updated `src/components/Footer.module.css` to remove the ticker band borders and separate framed-strip treatment, reducing the contrast so both marquees read as part of the footer itself rather than detached bars.
+   Verified with `npm run lint` and `npm run build`; lint passed with the existing warnings only, and the production build completed successfully.

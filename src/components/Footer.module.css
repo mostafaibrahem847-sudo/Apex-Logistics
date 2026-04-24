@@ -16,16 +16,11 @@
   align-items: center;
   overflow: hidden;
   min-height: clamp(72px, 9vw, 112px);
-  border-bottom: 1px solid rgba(200, 184, 154, 0.18);
-  background:
-    linear-gradient(90deg, rgba(200, 184, 154, 0.08), transparent 18%, transparent 82%, rgba(200, 184, 154, 0.08)),
-    #0a0a0a;
+  background: transparent;
 }
 
 .tickerBandBottom {
-  margin-top: 48px;
-  border-top: 1px solid rgba(200, 184, 154, 0.18);
-  border-bottom: 0;
+  margin: 18px 0 18px;
 }
 
 .tickerTrack {
@@ -45,7 +40,7 @@
   font-weight: var(--fw-bold);
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: rgba(200, 184, 154, 0.13);
+  color: rgba(200, 184, 154, 0.1);
   white-space: nowrap;
 }
 
