@@ -516,3 +516,7 @@
 120. Removed the visible line above the lower footer ticker.
    Updated `src/components/Footer.module.css` to eliminate the extra divider spacing above the lower `APEX LOGISTICS` marquee, removing the visible horizontal line that was making the strip feel unnecessarily separated.
    Verified with `npm run lint` and `npm run build`; lint passed with the existing warnings only, and the production build completed successfully.
+
+121. Removed the remaining visible lines above both footer ticker strips.
+   Updated `src/components/Footer.module.css` to remove the footer's top border and disable the standalone divider element, clearing the residual horizontal lines that were still appearing above the upper and lower `APEX LOGISTICS` marquees.
+   Verified with `npm run lint` and `npm run build`; lint passed with the existing warnings only, and the production build completed successfully.
