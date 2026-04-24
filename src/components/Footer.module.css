@@ -20,7 +20,9 @@
 }
 
 .tickerBandBottom {
-  margin-top: 18px;
+  width: 100vw;
+  margin: 12px 0 18px;
+  margin-left: calc(50% - 50vw);
 }
 
 .tickerTrack {
