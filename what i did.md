@@ -520,3 +520,7 @@
 121. Removed the remaining visible lines above both footer ticker strips.
    Updated `src/components/Footer.module.css` to remove the footer's top border and disable the standalone divider element, clearing the residual horizontal lines that were still appearing above the upper and lower `APEX LOGISTICS` marquees.
    Verified with `npm run lint` and `npm run build`; lint passed with the existing warnings only, and the production build completed successfully.
+
+122. Updated the shared link preview metadata to use the hero image instead of the default icon.
+   Updated `src/app/layout.tsx` to set `metadataBase`, add a full Open Graph image configuration pointing to `/images/hero-bg.webp`, and add a matching large-image Twitter card so shared links can display the hero-style visual preview.
+   Verification could not be completed in the current environment because `npm run lint` and `npm run build` could not find the local `eslint` and `next` executables.

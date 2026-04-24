@@ -29,6 +29,7 @@ const jozsikaLight = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://apex-logistics-two.vercel.app'),
   title: 'Apex Logistics — Moving The World Forward',
   description:
     'Precision-engineered supply chain solutions connecting every corner of the globe with speed, reliability, and intelligence. Global freight, warehousing, and last-mile delivery.',
@@ -37,6 +38,22 @@ export const metadata: Metadata = {
     title: 'Apex Logistics — Moving The World Forward',
     description: 'Precision-engineered supply chain solutions for the modern world.',
     type: 'website',
+    url: 'https://apex-logistics-two.vercel.app/',
+    siteName: 'Apex Logistics',
+    images: [
+      {
+        url: '/images/hero-bg.webp',
+        width: 1024,
+        height: 1024,
+        alt: 'Apex Logistics global network hero image',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Apex Logistics — Moving The World Forward',
+    description: 'Precision-engineered supply chain solutions for the modern world.',
+    images: ['/images/hero-bg.webp'],
   },
 };
 
