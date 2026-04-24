@@ -512,3 +512,7 @@
    Updated `src/components/Footer.tsx` to place the lower `APEX LOGISTICS` marquee immediately after the footer divider and before the bottom copyright/social row.
    Updated `src/components/Footer.module.css` so the lower ticker now breaks out of the constrained container with full viewport width using a centered `100vw` layout offset, while keeping the tighter spacing above the copyright line.
    Verified with `npm run lint` and `npm run build`; lint passed with the existing warnings only, and the production build completed successfully.
+
+120. Removed the visible line above the lower footer ticker.
+   Updated `src/components/Footer.module.css` to eliminate the extra divider spacing above the lower `APEX LOGISTICS` marquee, removing the visible horizontal line that was making the strip feel unnecessarily separated.
+   Verified with `npm run lint` and `npm run build`; lint passed with the existing warnings only, and the production build completed successfully.
