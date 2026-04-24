@@ -42,10 +42,10 @@ export const metadata: Metadata = {
     siteName: 'Apex Logistics',
     images: [
       {
-        url: '/images/hero-bg.webp',
-        width: 1024,
-        height: 1024,
-        alt: 'Apex Logistics global network hero image',
+        url: '/images/Screenshot%202026-04-24%20185557.png',
+        width: 1909,
+        height: 861,
+        alt: 'Apex Logistics hero section preview',
       },
     ],
   },
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Apex Logistics — Moving The World Forward',
     description: 'Precision-engineered supply chain solutions for the modern world.',
-    images: ['/images/hero-bg.webp'],
+    images: ['/images/Screenshot%202026-04-24%20185557.png'],
   },
 };
 

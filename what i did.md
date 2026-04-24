@@ -524,3 +524,7 @@
 122. Updated the shared link preview metadata to use the hero image instead of the default icon.
    Updated `src/app/layout.tsx` to set `metadataBase`, add a full Open Graph image configuration pointing to `/images/hero-bg.webp`, and add a matching large-image Twitter card so shared links can display the hero-style visual preview.
    Verification could not be completed in the current environment because `npm run lint` and `npm run build` could not find the local `eslint` and `next` executables.
+
+123. Swapped the shared link preview image to the uploaded hero screenshot.
+   Updated `src/app/layout.tsx` so the Open Graph and Twitter metadata now point to `/images/Screenshot 2026-04-24 185557.png`, using the screenshot's actual dimensions for a more accurate shared-link preview.
+   Verification could not be completed in the current environment because `npm run lint` and `npm run build` could not find the local `eslint` and `next` executables.
