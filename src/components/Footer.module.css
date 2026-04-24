@@ -1,6 +1,6 @@
 .footer {
   position: relative;
-  padding: 80px 0 40px;
+  padding: 0 0 40px;
   background: var(--bg-dark);
   border-top: 1px solid var(--border-dark);
 }
@@ -8,7 +8,45 @@
 .container {
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 0 var(--px);
+  padding: 80px var(--px) 0;
+}
+
+.tickerBand {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  min-height: clamp(72px, 9vw, 112px);
+  border-bottom: 1px solid rgba(200, 184, 154, 0.18);
+  background:
+    linear-gradient(90deg, rgba(200, 184, 154, 0.08), transparent 18%, transparent 82%, rgba(200, 184, 154, 0.08)),
+    #0a0a0a;
+}
+
+.tickerBandBottom {
+  margin-top: 48px;
+  border-top: 1px solid rgba(200, 184, 154, 0.18);
+  border-bottom: 0;
+}
+
+.tickerTrack {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  min-width: 200%;
+  animation: footerTicker 26s linear infinite;
+  will-change: transform;
+}
+
+.tickerItem {
+  flex: 0 0 auto;
+  padding-right: clamp(28px, 3vw, 54px);
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 4.25rem);
+  font-weight: var(--fw-bold);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(200, 184, 154, 0.13);
+  white-space: nowrap;
 }
 
 .top {
@@ -131,10 +169,24 @@
   color: var(--accent);
 }
 
+@keyframes footerTicker {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
 @media (max-width: 768px) {
   .top {
     grid-template-columns: 1fr;
     gap: 48px;
+  }
+
+  .container {
+    padding-top: 56px;
   }
 
   .linksGrid {

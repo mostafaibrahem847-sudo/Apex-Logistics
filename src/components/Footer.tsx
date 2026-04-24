@@ -35,6 +35,8 @@ const FOOTER_LINKS: Record<string, FooterLink[]> = {
   ],
 };
 
+const TICKER_ITEMS = Array.from({ length: 8 }, () => 'APEX LOGISTICS');
+
 export default function Footer() {
   const footerRef = useRef<HTMLElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
@@ -64,6 +66,21 @@ export default function Footer() {
 
   return (
     <footer ref={footerRef} className={styles.footer}>
+      <div className={styles.tickerBand} aria-hidden="true">
+        <div className={styles.tickerTrack}>
+          {TICKER_ITEMS.map((item, index) => (
+            <span key={`top-${index}`} className={styles.tickerItem}>
+              {item}
+            </span>
+          ))}
+          {TICKER_ITEMS.map((item, index) => (
+            <span key={`top-duplicate-${index}`} className={styles.tickerItem}>
+              {item}
+            </span>
+          ))}
+        </div>
+      </div>
+
       <div ref={contentRef} className={styles.container}>
         <div className={styles.top}>
           <div className={styles.brand}>
@@ -161,6 +178,21 @@ export default function Footer() {
               </svg>
             </a>
           </div>
+        </div>
+      </div>
+
+      <div className={`${styles.tickerBand} ${styles.tickerBandBottom}`} aria-hidden="true">
+        <div className={styles.tickerTrack}>
+          {TICKER_ITEMS.map((item, index) => (
+            <span key={`bottom-${index}`} className={styles.tickerItem}>
+              {item}
+            </span>
+          ))}
+          {TICKER_ITEMS.map((item, index) => (
+            <span key={`bottom-duplicate-${index}`} className={styles.tickerItem}>
+              {item}
+            </span>
+          ))}
         </div>
       </div>
     </footer>

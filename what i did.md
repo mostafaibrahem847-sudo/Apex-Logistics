@@ -492,3 +492,8 @@
    Updated `src/components/Footer.tsx` to remove `Blog`, make `Case Studies` open the existing `/Case study/APEX_Logistics_Case_Study.pdf` file in a new tab, and turn `Documentation` plus `API` into active internal links.
    Added `src/app/resources/documentation/page.tsx` and `src/app/resources/api/page.tsx`, both reusing `src/components/ComingSoonPage.tsx` so those two destinations open normally and display `cooming soon`.
    Verified with `npm run lint` and `npm run build`; lint passed with the existing warnings only, and the production build completed successfully.
+
+116. Added two large looping `APEX LOGISTICS` ticker bands to the footer.
+   Updated `src/components/Footer.tsx` to render one ticker strip above the footer content and another below it, each repeating `APEX LOGISTICS` across duplicated marquee tracks for a seamless loop.
+   Updated `src/components/Footer.module.css` to style the new bands with oversized headline typography, soft gold low-contrast text, framed borders, and a continuous right-to-left marquee animation that fits the site's existing dark footer language.
+   Verified with `npm run lint` and `npm run build`; lint passed with the existing warnings only, and the production build completed successfully.
